@@ -13,10 +13,10 @@ We provide interactive Jupyter Notebooks, Node.js scripts, and React components 
 * [**`basics/02_semantic_search.js`**](./basics/02_semantic_search.js) *(JavaScript)* - Discover how to run natural-language hybrid semantic searches across your visual library, and dynamically retrieve intelligent images.
 
 ### 💼 Industry Use Cases
-* [**`use-cases/01_life_sciences.ipynb`**](./use-cases/01_life_sciences.ipynb) *(Python)* - Upload complex formats (RAW/HEIC), search "dark data", and load arrays directly into PyTorch/Pandas seamlessly.
-* [**`use-cases/02_ecommerce.tsx`**](./use-cases/02_ecommerce.tsx) *(React SDK)* - Dynamically render catalog sizes on the fly via URL, strip image backgrounds, and integrate generative expand features into storefronts using `<PicshaImage>`.
-* [**`use-cases/03_headless_dam.js`**](./use-cases/03_headless_dam.js) *(Node.js)* - Treat Picsha as a Headless DAM. Trigger Claude PDF summaries, define relational asset hierarchies (`variant_of`), and configure MCP context.
-* [**`use-cases/04_media_entertainment.js`**](./use-cases/04_media_entertainment.js) *(JavaScript)* - Push massive broadcast files via TUS Resumable Uploads, leverage facial recognition via AWS Rekognition, and apply dynamic watermarking.
+* [**`use-cases/01_life_sciences.ipynb`**](./use-cases/01_life_sciences.ipynb) *(Python)* - Upload complex formats (RAW/HEIC) with signed URLs, search "dark data", and load images straight into PIL/PyTorch. Calls the REST API with `requests`.
+* [**`use-cases/02_ecommerce.tsx`**](./use-cases/02_ecommerce.tsx) *(React SDK)* - Dynamically render catalog sizes on the fly via URL, strip image backgrounds, and swap in generative backgrounds using `<PicshaImage>`, with server-side signing for the generative renders.
+* [**`use-cases/03_headless_dam.js`**](./use-cases/03_headless_dam.js) *(Node.js)* - Treat Picsha as a Headless DAM. Fetch document summaries, define relational asset hierarchies (`variant_of`), group assets, and configure MCP context.
+* [**`use-cases/04_media_entertainment.js`**](./use-cases/04_media_entertainment.js) *(JavaScript)* - Push massive broadcast files via TUS Resumable Uploads and register them as assets, name faces for facial recognition, and apply dynamic watermarking.
 
 ## Quick Start
 Clone this repository to your local machine:
@@ -25,6 +25,14 @@ git clone https://github.com/picsha-ai/cookbook.git
 cd cookbook
 export PICSHA_API_KEY="your_api_key_here"
 ```
+
+Then run a script (Node.js 18 or later):
+```bash
+node basics/01_api_basics.js
+node basics/02_semantic_search.js
+```
+
+The examples call the production API with your key. The upload and DAM examples create real assets, groups and relationships in your library.
 
 ## Contributing
 
