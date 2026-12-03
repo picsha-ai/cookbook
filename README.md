@@ -37,3 +37,7 @@ The examples call the production API with your key. The upload and DAM examples 
 ## Contributing
 
 We love seeing what our community builds! If you've created a unique script, an MCP Agent integration, or an advanced transformation workflow, please consider submitting a **Pull Request**.
+
+## License
+
+[MIT](LICENSE)
