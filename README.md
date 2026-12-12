@@ -1,6 +1,6 @@
 # Picsha AI Cookbook 📖
 
-Welcome to the **Picsha AI Cookbook**! This repository is your go-to resource for practical, ready-to-run examples demonstrating how to harness the power of the [Picsha AI Platform](https://picsha.ai). 
+Welcome to the **Picsha AI Cookbook**! This repository is your go-to resource for practical, ready-to-run examples demonstrating how to harness the power of the [Picsha AI Platform](https://www.picsha.ai/?utm_source=github&utm_medium=readme&utm_campaign=cookbook). 
 
 Picsha AI is the **Agentic Media Server**—we don't just store files; we run intelligent pipelines to vectorize, summarize, and process your media so it's instantly actionable for LLMs and autonomous agents.
 
